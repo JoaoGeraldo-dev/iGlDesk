@@ -537,3 +537,12 @@ ser validados antes da criação das migrações.
 
 Este documento não representa um script SQL
 pronto para execução.
+
+## 17. Diagrama físico da fundação
+
+O diagrama abaixo representa as 12 tabelas iniciais
+do iGlDesk e seus relacionamentos.
+
+![Diagrama Entidade-Relacionamento](igldesk-foundation.svg)
+
+[Modelo editável do MySQL Workbench](DER.mwb)
